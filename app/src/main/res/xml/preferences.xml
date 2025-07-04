@@ -21,9 +21,9 @@
         <com.limelight.preferences.SeekBarPreference
             android:key="seekbar_bitrate_kbps"
             android:dialogMessage="@string/summary_seekbar_bitrate"
-            seekbar:min="500"
-            android:max="150000"
-            seekbar:step="500"
+            seekbar:min="100"
+            android:max="100000"
+            seekbar:step="100"
             seekbar:keyStep="1000"
             seekbar:divisor="1000"
             android:summary="@string/summary_seekbar_bitrate"

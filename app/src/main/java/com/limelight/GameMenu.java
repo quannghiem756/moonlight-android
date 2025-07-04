@@ -172,10 +172,14 @@ public class GameMenu {
                         () -> sendKeys(new short[]{KeyboardTranslator.VK_LWIN, KeyboardTranslator.VK_G})),
                 new MenuOption(getString(R.string.game_menu_send_keys_shift_tab),
                         () -> sendKeys(new short[]{KeyboardTranslator.VK_LSHIFT, KeyboardTranslator.VK_TAB})),
-                new MenuOption(getString(R.string.game_menu_send_keys_insert),
-                        () -> sendKeys(new short[]{KeyboardTranslator.VK_INSERT})),
-                new MenuOption(getString(R.string.game_menu_send_move_window),
-                        () -> sendKeys(new short[]{KeyboardTranslator.VK_LSHIFT, KeyboardTranslator.VK_LWIN, KeyboardTranslator.VK_RIGHT}))
+                new MenuOption(getString(R.string.game_menu_open_task_manager),
+                        () -> sendKeys(new short[]{KeyboardTranslator.VK_LCONTROL, KeyboardTranslator.VK_LSHIFT, KeyboardTranslator.VK_ESCAPE})),
+                new MenuOption(getString(R.string.game_menu_toggle_lossles_scaling),
+                        () -> sendKeys(new short[]{KeyboardTranslator.VK_LCONTROL, KeyboardTranslator.VK_MENU, KeyboardTranslator.VK_S})),
+                new MenuOption(getString(R.string.game_menu_close_current_windows),
+                        () -> sendKeys(new short[]{KeyboardTranslator.VK_MENU, KeyboardTranslator.VK_F4})),
+                        new MenuOption(getString(R.string.game_menu_alt_v),
+                        () -> sendKeys(new short[]{KeyboardTranslator.VK_MENU, KeyboardTranslator.VK_V})),
         }, true); // true to indicate this is a submenu
     }
 

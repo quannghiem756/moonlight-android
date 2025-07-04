@@ -153,9 +153,10 @@
     <string name="game_menu_send_keys_win_d">Send WIN + D (Switch to Desktop)</string>
     <string name="game_menu_send_keys_win_g">Send WIN + G (Open Xbox Game Bar)</string>
     <string name="game_menu_send_keys_shift_tab">Send SHIFT + TAB (Open Steam Overlay)</string>
-    <string name="game_menu_send_keys_insert">Send Insert (Toggle FPS Monitor)</string>
-    <string name="game_menu_send_move_window">Send WIN + SHIFT + RIGHT</string>
-    <string name="game_menu_send_P">Send P key</string>
+    <string name="game_menu_open_task_manager">Send CRTL + SHIFT + ESC (Open Task Mangager)</string>
+    <string name="game_menu_toggle_lossles_scaling">Send CRTL + ALT + S (Toggle Lossless Scaling)</string>
+    <string name="game_menu_close_current_windows">Send ALT + F4 (Close current windows)</string>
+    <string name="game_menu_alt_v">Send ALT + V </string>
 
     <!-- Add computer manually activity -->
     <string name="title_add_pc">Add PC Manually</string>
